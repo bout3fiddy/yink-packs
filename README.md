@@ -1,6 +1,6 @@
-# tldraw-sync packs
+# Yink packs
 
-The list of packs for [tldraw-sync](https://github.com/bout3fiddy/tldraw-sync).
+The list of packs for [Yink](https://github.com/bout3fiddy/yink).
 
 A pack teaches a board's agents a craft. It is a folder with one page, `PACK.md`, that every
 agent of a board given the pack is told when it starts, and beside it the scripts and examples
@@ -8,7 +8,7 @@ that page names. A board is given packs from its menu, under Packs.
 
 | Pack | What it teaches |
 | --- | --- |
-| [design](https://github.com/bout3fiddy/tldraw-sync-pack-design) | Interface designs true to the app, at iPad and phone sizes, checked before shown |
+| [design](https://github.com/bout3fiddy/yink-pack-design) | Interface designs true to the app, at iPad and phone sizes, checked before shown |
 
 ## What this list holds
 
